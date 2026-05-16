@@ -1,0 +1,928 @@
+[
+  {
+    "kp_id": "KP-0001",
+    "name": "教材-人民教育出版社-数学-二年级上册",
+    "chapter": "",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#1",
+    "evidence": "教材-人民教育出版社-数学-二年级上册",
+    "page_no": null,
+    "cognitive_level": "分析",
+    "difficulty": "高",
+    "prerequisite_ids": [],
+    "next_ids": [
+      "KP-0002"
+    ],
+    "teaching_goal": "理解并能运用“教材-人民教育出版社-数学-二年级上册”解决典型问题",
+    "assessment_weight": 0.057,
+    "weakness_score": 0.8,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0002",
+    "name": "数 学 字 7",
+    "chapter": "数 学 字 7",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#6",
+    "evidence": "数 学 字 7",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0001"
+    ],
+    "next_ids": [
+      "KP-0003"
+    ],
+    "teaching_goal": "理解并能运用“数 学 字 7”解决典型问题",
+    "assessment_weight": 0.0265,
+    "weakness_score": 0.28,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0003",
+    "name": "二年级",
+    "chapter": "二年级",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#7",
+    "evidence": "二年级",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0002"
+    ],
+    "next_ids": [
+      "KP-0004"
+    ],
+    "teaching_goal": "理解并能运用“二年级”解决典型问题",
+    "assessment_weight": 0.0313,
+    "weakness_score": 0.38,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0004",
+    "name": "教材图片",
+    "chapter": "二年级",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#9",
+    "evidence": "教材图片",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0003"
+    ],
+    "next_ids": [
+      "KP-0005"
+    ],
+    "teaching_goal": "理解并能运用“教材图片”解决典型问题",
+    "assessment_weight": 0.0324,
+    "weakness_score": 0.74,
+    "related_formulas": [],
+    "related_figures": [
+      "教材-人民教育出版社-数学-二年级上册.md#9"
+    ],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0005",
+    "name": "致同学",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#30",
+    "evidence": "致同学",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0004"
+    ],
+    "next_ids": [
+      "KP-0006"
+    ],
+    "teaching_goal": "理解并能运用“致同学”解决典型问题",
+    "assessment_weight": 0.0197,
+    "weakness_score": 0.35,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0006",
+    "name": "新学期开始了，你还记得聪聪吗？它会继续与你一起探索数学奥秘",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#31",
+    "evidence": "新学期开始了，你还记得聪聪吗？它会继续与你一起探索数学奥秘。",
+    "page_no": 1,
+    "cognitive_level": "分析",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0005"
+    ],
+    "next_ids": [
+      "KP-0007"
+    ],
+    "teaching_goal": "理解并能运用“新学期开始了，你还记得聪聪吗？它会继续与你一起探索数学奥秘”解决典型问题",
+    "assessment_weight": 0.0329,
+    "weakness_score": 0.79,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0007",
+    "name": "通过前面的学习，你已经认识了加法和减法。本学期，你将认识新的运算",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#32",
+    "evidence": "通过前面的学习，你已经认识了加法和减法。本学期，你将认识新的运算——乘法和除法，乘法口诀对你十分重要。",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0006"
+    ],
+    "next_ids": [
+      "KP-0008"
+    ],
+    "teaching_goal": "理解并能运用“通过前面的学习，你已经认识了加法和减法。本学期，你将认识新的运算”解决典型问题",
+    "assessment_weight": 0.0225,
+    "weakness_score": 0.51,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0008",
+    "name": "3×5=15(人）",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#33",
+    "evidence": "3×5=15(人）",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0007"
+    ],
+    "next_ids": [
+      "KP-0009"
+    ],
+    "teaching_goal": "理解并能运用“3×5=15(人）”解决典型问题",
+    "assessment_weight": 0.0232,
+    "weakness_score": 0.55,
+    "related_formulas": [
+      "3×5=15(人）"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0009",
+    "name": "你还将学习分类与整理，初步经历统计的过程",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#37",
+    "evidence": "你还将学习分类与整理，初步经历统计的过程。",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0008"
+    ],
+    "next_ids": [
+      "KP-0010"
+    ],
+    "teaching_goal": "理解并能运用“你还将学习分类与整理，初步经历统计的过程”解决典型问题",
+    "assessment_weight": 0.0282,
+    "weakness_score": 0.57,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0010",
+    "name": "除了动脑，你还要动手，借助制作方向牌等活动，了解位置与方向；通过",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#38",
+    "evidence": "除了动脑，你还要动手，借助制作方向牌等活动，了解位置与方向；通过量一量、画一画，认识长度单位并测量长度",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0009"
+    ],
+    "next_ids": [
+      "KP-0011"
+    ],
+    "teaching_goal": "理解并能运用“除了动脑，你还要动手，借助制作方向牌等活动，了解位置与方向；通过”解决典型问题",
+    "assessment_weight": 0.0227,
+    "weakness_score": 0.52,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0011",
+    "name": "分类与整理",
+    "chapter": "分类与整理",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#52",
+    "evidence": "分类与整理",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0010"
+    ],
+    "next_ids": [
+      "KP-0012"
+    ],
+    "teaching_goal": "理解并能运用“分类与整理”解决典型问题",
+    "assessment_weight": 0.0223,
+    "weakness_score": 0.86,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0012",
+    "name": "把下面的气球分类",
+    "chapter": "分类与整理",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#54",
+    "evidence": "把下面的气球分类。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0011"
+    ],
+    "next_ids": [
+      "KP-0013"
+    ],
+    "teaching_goal": "理解并能运用“把下面的气球分类”解决典型问题",
+    "assessment_weight": 0.032,
+    "weakness_score": 0.62,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0013",
+    "name": "按形状分类，每种气球各有几个？将结果表示出来",
+    "chapter": "分类与整理",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#60",
+    "evidence": "按形状分类，每种气球各有几个？将结果表示出来。",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0012"
+    ],
+    "next_ids": [
+      "KP-0014"
+    ],
+    "teaching_goal": "理解并能运用“按形状分类，每种气球各有几个？将结果表示出来”解决典型问题",
+    "assessment_weight": 0.0199,
+    "weakness_score": 0.69,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0014",
+    "name": "我这样表示分的结果",
+    "chapter": "分类与整理",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#73",
+    "evidence": "我这样表示分的结果。",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0013"
+    ],
+    "next_ids": [
+      "KP-0015"
+    ],
+    "teaching_goal": "理解并能运用“我这样表示分的结果”解决典型问题",
+    "assessment_weight": 0.0227,
+    "weakness_score": 0.89,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0015",
+    "name": "哪种气球最多？哪种最少？",
+    "chapter": "分类与整理",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#80",
+    "evidence": "哪种气球最多？哪种最少？",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0014"
+    ],
+    "next_ids": [
+      "KP-0016"
+    ],
+    "teaching_goal": "理解并能运用“哪种气球最多？哪种最少？”解决典型问题",
+    "assessment_weight": 0.0251,
+    "weakness_score": 0.7,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0016",
+    "name": "按颜色分，你是怎样表示分的结果的？",
+    "chapter": "分类与整理",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#81",
+    "evidence": "按颜色分，你是怎样表示分的结果的？",
+    "page_no": 1,
+    "cognitive_level": "分析",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0015"
+    ],
+    "next_ids": [
+      "KP-0017"
+    ],
+    "teaching_goal": "理解并能运用“按颜色分，你是怎样表示分的结果的？”解决典型问题",
+    "assessment_weight": 0.0362,
+    "weakness_score": 0.8,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0017",
+    "name": "说一说：生活中还有哪些需要分类整理的事情？分类整理有哪些好处？",
+    "chapter": "分类与整理",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#83",
+    "evidence": "说一说：生活中还有哪些需要分类整理的事情？分类整理有哪些好处？",
+    "page_no": 1,
+    "cognitive_level": "分析",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0016"
+    ],
+    "next_ids": [
+      "KP-0018"
+    ],
+    "teaching_goal": "理解并能运用“说一说：生活中还有哪些需要分类整理的事情？分类整理有哪些好处？”解决典型问题",
+    "assessment_weight": 0.0165,
+    "weakness_score": 0.45,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": [
+      "说一说：生活中还有哪些需要分类整理的事情？分类整理有哪些好处？"
+    ]
+  },
+  {
+    "kp_id": "KP-0018",
+    "name": "分类整理后，物品更容易找到",
+    "chapter": "分类与整理",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#85",
+    "evidence": "分类整理后，物品更容易找到。",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0017"
+    ],
+    "next_ids": [
+      "KP-0019"
+    ],
+    "teaching_goal": "理解并能运用“分类整理后，物品更容易找到”解决典型问题",
+    "assessment_weight": 0.0194,
+    "weakness_score": 0.65,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0019",
+    "name": "做一做",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#90",
+    "evidence": "做一做",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0018"
+    ],
+    "next_ids": [
+      "KP-0020"
+    ],
+    "teaching_goal": "理解并能运用“做一做”解决典型问题",
+    "assessment_weight": 0.0128,
+    "weakness_score": 0.26,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": [
+      "做一做"
+    ]
+  },
+  {
+    "kp_id": "KP-0020",
+    "name": "1 按形状分一分，再涂一涂、填一填",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#91",
+    "evidence": "1 按形状分一分，再涂一涂、填一填。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0019"
+    ],
+    "next_ids": [
+      "KP-0021"
+    ],
+    "teaching_goal": "理解并能运用“1 按形状分一分，再涂一涂、填一填”解决典型问题",
+    "assessment_weight": 0.0297,
+    "weakness_score": 0.6,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0021",
+    "name": "② 把下面的蔬菜分类",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#94",
+    "evidence": "② 把下面的蔬菜分类。",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0020"
+    ],
+    "next_ids": [
+      "KP-0022"
+    ],
+    "teaching_goal": "理解并能运用“② 把下面的蔬菜分类”解决典型问题",
+    "assessment_weight": 0.0253,
+    "weakness_score": 0.55,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0022",
+    "name": "（1）按蔬菜的种类分一分，将结果表示出来",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#100",
+    "evidence": "（1）按蔬菜的种类分一分，将结果表示出来。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0021"
+    ],
+    "next_ids": [
+      "KP-0023"
+    ],
+    "teaching_goal": "理解并能运用“（1）按蔬菜的种类分一分，将结果表示出来”解决典型问题",
+    "assessment_weight": 0.0299,
+    "weakness_score": 0.61,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0023",
+    "name": "（2）哪种蔬菜最多？哪种最少？",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#101",
+    "evidence": "（2）哪种蔬菜最多？哪种最少？",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0022"
+    ],
+    "next_ids": [
+      "KP-0024"
+    ],
+    "teaching_goal": "理解并能运用“（2）哪种蔬菜最多？哪种最少？”解决典型问题",
+    "assessment_weight": 0.0256,
+    "weakness_score": 0.56,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0024",
+    "name": "分两组做游戏，可以怎样分组呢？",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#103",
+    "evidence": "分两组做游戏，可以怎样分组呢？",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0023"
+    ],
+    "next_ids": [
+      "KP-0025"
+    ],
+    "teaching_goal": "理解并能运用“分两组做游戏，可以怎样分组呢？”解决典型问题",
+    "assessment_weight": 0.0218,
+    "weakness_score": 0.38,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0025",
+    "name": "我按大人和孩子分",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#106",
+    "evidence": "我按大人和孩子分。",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0024"
+    ],
+    "next_ids": [
+      "KP-0026"
+    ],
+    "teaching_goal": "理解并能运用“我按大人和孩子分”解决典型问题",
+    "assessment_weight": 0.0218,
+    "weakness_score": 0.38,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0026",
+    "name": "可以把分组结果整理到表格中",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#109",
+    "evidence": "可以把分组结果整理到表格中。",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0025"
+    ],
+    "next_ids": [
+      "KP-0027"
+    ],
+    "teaching_goal": "理解并能运用“可以把分组结果整理到表格中”解决典型问题",
+    "assessment_weight": 0.0206,
+    "weakness_score": 0.52,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0027",
+    "name": "想一想：还可以按什么分组？",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#112",
+    "evidence": "想一想：还可以按什么分组？",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0026"
+    ],
+    "next_ids": [
+      "KP-0028"
+    ],
+    "teaching_goal": "理解并能运用“想一想：还可以按什么分组？”解决典型问题",
+    "assessment_weight": 0.0239,
+    "weakness_score": 0.71,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": [
+      "想一想：还可以按什么分组？"
+    ]
+  },
+  {
+    "kp_id": "KP-0028",
+    "name": "对比分组结果，你发现了什么？",
+    "chapter": "对比分组结果，你发现了什么？",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#114",
+    "evidence": "对比分组结果，你发现了什么？",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0027"
+    ],
+    "next_ids": [
+      "KP-0029"
+    ],
+    "teaching_goal": "理解并能运用“对比分组结果，你发现了什么？”解决典型问题",
+    "assessment_weight": 0.0253,
+    "weakness_score": 0.7,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0029",
+    "name": "分类标准不同，结果可能不同，但总数不变",
+    "chapter": "对比分组结果，你发现了什么？",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#115",
+    "evidence": "分类标准不同，结果可能不同，但总数不变。",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0028"
+    ],
+    "next_ids": [
+      "KP-0030"
+    ],
+    "teaching_goal": "理解并能运用“分类标准不同，结果可能不同，但总数不变”解决典型问题",
+    "assessment_weight": 0.0251,
+    "weakness_score": 0.68,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0030",
+    "name": "1 把下面的衣服分成两类，将结果整理在表格中",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#119",
+    "evidence": "1 把下面的衣服分成两类，将结果整理在表格中。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0029"
+    ],
+    "next_ids": [
+      "KP-0031"
+    ],
+    "teaching_goal": "理解并能运用“1 把下面的衣服分成两类，将结果整理在表格中”解决典型问题",
+    "assessment_weight": 0.0127,
+    "weakness_score": 0.25,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0031",
+    "name": "② 将下面的动物分成两类，可以怎样分？",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#122",
+    "evidence": "② 将下面的动物分成两类，可以怎样分？",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0030"
+    ],
+    "next_ids": [
+      "KP-0032"
+    ],
+    "teaching_goal": "理解并能运用“② 将下面的动物分成两类，可以怎样分？”解决典型问题",
+    "assessment_weight": 0.0132,
+    "weakness_score": 0.29,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0032",
+    "name": "（1）把分类的结果表示出来",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#124",
+    "evidence": "（1）把分类的结果表示出来。",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0031"
+    ],
+    "next_ids": [
+      "KP-0033"
+    ],
+    "teaching_goal": "理解并能运用“（1）把分类的结果表示出来”解决典型问题",
+    "assessment_weight": 0.0222,
+    "weakness_score": 0.4,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0033",
+    "name": "（2）根据分类的结果，你能提出什么数学问题？",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#126",
+    "evidence": "（2）根据分类的结果，你能提出什么数学问题？",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0032"
+    ],
+    "next_ids": [
+      "KP-0034"
+    ],
+    "teaching_goal": "理解并能运用“（2）根据分类的结果，你能提出什么数学问题？”解决典型问题",
+    "assessment_weight": 0.0245,
+    "weakness_score": 0.74,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0034",
+    "name": "丽丽不小心打翻了纽扣盒",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#131",
+    "evidence": "丽丽不小心打翻了纽扣盒。",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0033"
+    ],
+    "next_ids": [
+      "KP-0035"
+    ],
+    "teaching_goal": "理解并能运用“丽丽不小心打翻了纽扣盒”解决典型问题",
+    "assessment_weight": 0.0218,
+    "weakness_score": 0.38,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0035",
+    "name": "这些纽扣怎样分类？",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#133",
+    "evidence": "这些纽扣怎样分类？",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0034"
+    ],
+    "next_ids": [
+      "KP-0036"
+    ],
+    "teaching_goal": "理解并能运用“这些纽扣怎样分类？”解决典型问题",
+    "assessment_weight": 0.022,
+    "weakness_score": 0.39,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0036",
+    "name": "小组讨论：怎样分类？用下面的纽扣图片分一分",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#134",
+    "evidence": "小组讨论：怎样分类？用下面的纽扣图片分一分。",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0035"
+    ],
+    "next_ids": [
+      "KP-0037"
+    ],
+    "teaching_goal": "理解并能运用“小组讨论：怎样分类？用下面的纽扣图片分一分”解决典型问题",
+    "assessment_weight": 0.0258,
+    "weakness_score": 0.57,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0037",
+    "name": "上面分类的结果，还可以继续分吗？",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#151",
+    "evidence": "上面分类的结果，还可以继续分吗？",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0036"
+    ],
+    "next_ids": [
+      "KP-0038"
+    ],
+    "teaching_goal": "理解并能运用“上面分类的结果，还可以继续分吗？”解决典型问题",
+    "assessment_weight": 0.0187,
+    "weakness_score": 0.68,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0038",
+    "name": "第二次分类的结果，还可以继续分吗？",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#163",
+    "evidence": "第二次分类的结果，还可以继续分吗？",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0037"
+    ],
+    "next_ids": [
+      "KP-0039"
+    ],
+    "teaching_goal": "理解并能运用“第二次分类的结果，还可以继续分吗？”解决典型问题",
+    "assessment_weight": 0.0354,
+    "weakness_score": 0.84,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0039",
+    "name": "还可以按……分，最后分成了 类",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#165",
+    "evidence": "还可以按……分，最后分成了 类。",
+    "page_no": 11,
+    "cognitive_level": "识记",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0038"
+    ],
+    "next_ids": [
+      "KP-0040"
+    ],
+    "teaching_goal": "理解并能运用“还可以按……分，最后分成了 类”解决典型问题",
+    "assessment_weight": 0.0299,
+    "weakness_score": 0.61,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0040",
+    "name": "回顾分类过程，对比每次分类结果，你有什么发现？",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-二年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-二年级上册.md#167",
+    "evidence": "回顾分类过程，对比每次分类结果，你有什么发现？",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0039"
+    ],
+    "next_ids": [],
+    "teaching_goal": "理解并能运用“回顾分类过程，对比每次分类结果，你有什么发现？”解决典型问题",
+    "assessment_weight": 0.0215,
+    "weakness_score": 0.88,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0001"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0003"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0004"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0011"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0016"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0017"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0019"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0022"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0024"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0025"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0027"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0029"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0030"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0032"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0034"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0036"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0037"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0041"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0042"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0043"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0044"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0045"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0046"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0047"
+  },
+  {
+    "code": "FORMULA_CHECK_WEAK",
+    "severity": "warning",
+    "message": "公式类知识点题目缺少公式表述",
+    "target": "Q-0050"
+  }
+]

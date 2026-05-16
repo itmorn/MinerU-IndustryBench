@@ -1,0 +1,932 @@
+[
+  {
+    "kp_id": "KP-0001",
+    "name": "教材-人民教育出版社-数学-三年级上册",
+    "chapter": "",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#1",
+    "evidence": "教材-人民教育出版社-数学-三年级上册",
+    "page_no": null,
+    "cognitive_level": "分析",
+    "difficulty": "低",
+    "prerequisite_ids": [],
+    "next_ids": [
+      "KP-0002"
+    ],
+    "teaching_goal": "理解并能运用“教材-人民教育出版社-数学-三年级上册”解决典型问题",
+    "assessment_weight": 0.0268,
+    "weakness_score": 0.47,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0002",
+    "name": "数 学 子 +",
+    "chapter": "数 学 子 +",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#6",
+    "evidence": "数 学 子 +",
+    "page_no": 1,
+    "cognitive_level": "分析",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0001"
+    ],
+    "next_ids": [
+      "KP-0003"
+    ],
+    "teaching_goal": "理解并能运用“数 学 子 +”解决典型问题",
+    "assessment_weight": 0.0465,
+    "weakness_score": 0.79,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0003",
+    "name": "三年级",
+    "chapter": "三年级",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#7",
+    "evidence": "三年级",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0002"
+    ],
+    "next_ids": [
+      "KP-0004"
+    ],
+    "teaching_goal": "理解并能运用“三年级”解决典型问题",
+    "assessment_weight": 0.0232,
+    "weakness_score": 0.33,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0004",
+    "name": "教材图片",
+    "chapter": "三年级",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#9",
+    "evidence": "教材图片",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0003"
+    ],
+    "next_ids": [
+      "KP-0005"
+    ],
+    "teaching_goal": "理解并能运用“教材图片”解决典型问题",
+    "assessment_weight": 0.0263,
+    "weakness_score": 0.52,
+    "related_formulas": [],
+    "related_figures": [
+      "教材-人民教育出版社-数学-三年级上册.md#9"
+    ],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0005",
+    "name": "致同学",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#33",
+    "evidence": "致同学",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0004"
+    ],
+    "next_ids": [
+      "KP-0006"
+    ],
+    "teaching_goal": "理解并能运用“致同学”解决典型问题",
+    "assessment_weight": 0.0177,
+    "weakness_score": 0.35,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0006",
+    "name": "新学期开始了，你将和聪聪一起继续探索神奇的数学世界",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#34",
+    "evidence": "新学期开始了，你将和聪聪一起继续探索神奇的数学世界。",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0005"
+    ],
+    "next_ids": [
+      "KP-0007"
+    ],
+    "teaching_goal": "理解并能运用“新学期开始了，你将和聪聪一起继续探索神奇的数学世界”解决典型问题",
+    "assessment_weight": 0.022,
+    "weakness_score": 0.39,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0007",
+    "name": "通过前面的学习，你已经学会了表内乘、除法。本学期，你将挑战更大的",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#35",
+    "evidence": "通过前面的学习，你已经学会了表内乘、除法。本学期，你将挑战更大的数的乘法计算，而且还将学习一种新的计算方法，你已经背熟的乘法口诀仍然大有作用。",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0006"
+    ],
+    "next_ids": [
+      "KP-0008"
+    ],
+    "teaching_goal": "理解并能运用“通过前面的学习，你已经学会了表内乘、除法。本学期，你将挑战更大的”解决典型问题",
+    "assessment_weight": 0.0234,
+    "weakness_score": 0.7,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0008",
+    "name": "你已经认识了一些立体图形和平面图形。本学期，聪聪将带你从不同的角",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#36",
+    "evidence": "你已经认识了一些立体图形和平面图形。本学期，聪聪将带你从不同的角度观察立体图形，进一步研究图形的边和角。",
+    "page_no": 1,
+    "cognitive_level": "分析",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0007"
+    ],
+    "next_ids": [
+      "KP-0009"
+    ],
+    "teaching_goal": "理解并能运用“你已经认识了一些立体图形和平面图形。本学期，聪聪将带你从不同的角”解决典型问题",
+    "assessment_weight": 0.03,
+    "weakness_score": 0.8,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0009",
+    "name": "当把一个物品或一些物品平均分成几份的时候，怎样表示分的结果呢？你",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#40",
+    "evidence": "当把一个物品或一些物品平均分成几份的时候，怎样表示分的结果呢？你将学习一种新的数- 一分数。",
+    "page_no": 1,
+    "cognitive_level": "分析",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0008"
+    ],
+    "next_ids": [
+      "KP-0010"
+    ],
+    "teaching_goal": "理解并能运用“当把一个物品或一些物品平均分成几份的时候，怎样表示分的结果呢？你”解决典型问题",
+    "assessment_weight": 0.0157,
+    "weakness_score": 0.47,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0010",
+    "name": "本学期，你还将探寻曹冲称象背后的数学原理，认识质量单位和一些新的",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#41",
+    "evidence": "本学期，你还将探寻曹冲称象背后的数学原理，认识质量单位和一些新的长度单位·…",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0009"
+    ],
+    "next_ids": [
+      "KP-0011"
+    ],
+    "teaching_goal": "理解并能运用“本学期，你还将探寻曹冲称象背后的数学原理，认识质量单位和一些新的”解决典型问题",
+    "assessment_weight": 0.0208,
+    "weakness_score": 0.86,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0011",
+    "name": "分数的初步认识 73",
+    "chapter": "致同学",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#52",
+    "evidence": "分数的初步认识 73",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0010"
+    ],
+    "next_ids": [
+      "KP-0012"
+    ],
+    "teaching_goal": "理解并能运用“分数的初步认识 73”解决典型问题",
+    "assessment_weight": 0.0174,
+    "weakness_score": 0.33,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0012",
+    "name": "观察物体",
+    "chapter": "观察物体",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#55",
+    "evidence": "观察物体",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0011"
+    ],
+    "next_ids": [
+      "KP-0013"
+    ],
+    "teaching_goal": "理解并能运用“观察物体”解决典型问题",
+    "assessment_weight": 0.0178,
+    "weakness_score": 0.33,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0013",
+    "name": "下面左边的四幅图分别是谁看到的？为什么他们看到的样子不同？",
+    "chapter": "观察物体",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#56",
+    "evidence": "下面左边的四幅图分别是谁看到的？为什么他们看到的样子不同？",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0012"
+    ],
+    "next_ids": [
+      "KP-0014"
+    ],
+    "teaching_goal": "理解并能运用“下面左边的四幅图分别是谁看到的？为什么他们看到的样子不同？”解决典型问题",
+    "assessment_weight": 0.0303,
+    "weakness_score": 0.62,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0014",
+    "name": "从不同方向看到的形状是不同的",
+    "chapter": "观察物体",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#59",
+    "evidence": "从不同方向看到的形状是不同的。",
+    "page_no": 1,
+    "cognitive_level": "分析",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0013"
+    ],
+    "next_ids": [
+      "KP-0015"
+    ],
+    "teaching_goal": "理解并能运用“从不同方向看到的形状是不同的”解决典型问题",
+    "assessment_weight": 0.0347,
+    "weakness_score": 0.82,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0015",
+    "name": "下面右边的三幅图分别是谁看到的？",
+    "chapter": "观察物体",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#61",
+    "evidence": "下面右边的三幅图分别是谁看到的？",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0014"
+    ],
+    "next_ids": [
+      "KP-0016"
+    ],
+    "teaching_goal": "理解并能运用“下面右边的三幅图分别是谁看到的？”解决典型问题",
+    "assessment_weight": 0.0264,
+    "weakness_score": 0.44,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0016",
+    "name": "我和小明看到的是一样的",
+    "chapter": "观察物体",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#62",
+    "evidence": "我和小明看到的是一样的。",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0015"
+    ],
+    "next_ids": [
+      "KP-0017"
+    ],
+    "teaching_goal": "理解并能运用“我和小明看到的是一样的”解决典型问题",
+    "assessment_weight": 0.0262,
+    "weakness_score": 0.43,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0017",
+    "name": "再照上面的样子观察一下",
+    "chapter": "观察物体",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#64",
+    "evidence": "再照上面的样子观察一下",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0016"
+    ],
+    "next_ids": [
+      "KP-0018"
+    ],
+    "teaching_goal": "理解并能运用“再照上面的样子观察一下”解决典型问题",
+    "assessment_weight": 0.0223,
+    "weakness_score": 0.38,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0018",
+    "name": "说一说，猜一猜",
+    "chapter": "说一说，猜一猜。",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#67",
+    "evidence": "说一说，猜一猜。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0017"
+    ],
+    "next_ids": [
+      "KP-0019"
+    ],
+    "teaching_goal": "理解并能运用“说一说，猜一猜”解决典型问题",
+    "assessment_weight": 0.0338,
+    "weakness_score": 0.61,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": [
+      "说一说，猜一猜。"
+    ]
+  },
+  {
+    "kp_id": "KP-0019",
+    "name": "我观察一个立体图形，看到的一个面是正方形",
+    "chapter": "说一说，猜一猜。",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#70",
+    "evidence": "我观察一个立体图形，看到的一个面是正方形。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0018"
+    ],
+    "next_ids": [
+      "KP-0020"
+    ],
+    "teaching_goal": "理解并能运用“我观察一个立体图形，看到的一个面是正方形”解决典型问题",
+    "assessment_weight": 0.0296,
+    "weakness_score": 0.59,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0020",
+    "name": "可能是正方体，因为正方体的面都是正方形。也可能是……",
+    "chapter": "说一说，猜一猜。",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#71",
+    "evidence": "可能是正方体，因为正方体的面都是正方形。也可能是……",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0019"
+    ],
+    "next_ids": [
+      "KP-0021"
+    ],
+    "teaching_goal": "理解并能运用“可能是正方体，因为正方体的面都是正方形。也可能是……”解决典型问题",
+    "assessment_weight": 0.0209,
+    "weakness_score": 0.68,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0021",
+    "name": "做一做",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#74",
+    "evidence": "做一做",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0020"
+    ],
+    "next_ids": [
+      "KP-0022"
+    ],
+    "teaching_goal": "理解并能运用“做一做”解决典型问题",
+    "assessment_weight": 0.0133,
+    "weakness_score": 0.26,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": [
+      "做一做"
+    ]
+  },
+  {
+    "kp_id": "KP-0022",
+    "name": "正方体相对两个面上的数，和是7",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#78",
+    "evidence": "正方体相对两个面上的数，和是7。",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0021"
+    ],
+    "next_ids": [
+      "KP-0023"
+    ],
+    "teaching_goal": "理解并能运用“正方体相对两个面上的数，和是7”解决典型问题",
+    "assessment_weight": 0.0184,
+    "weakness_score": 0.65,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0023",
+    "name": "小明看到的数是（）",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#79",
+    "evidence": "小明看到的数是（）。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0022"
+    ],
+    "next_ids": [
+      "KP-0024"
+    ],
+    "teaching_goal": "理解并能运用“小明看到的数是（）”解决典型问题",
+    "assessment_weight": 0.0264,
+    "weakness_score": 0.59,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0024",
+    "name": "小红看到的数是（）",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#80",
+    "evidence": "小红看到的数是（）。",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0023"
+    ],
+    "next_ids": [
+      "KP-0025"
+    ],
+    "teaching_goal": "理解并能运用“小红看到的数是（）”解决典型问题",
+    "assessment_weight": 0.0308,
+    "weakness_score": 0.64,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0025",
+    "name": "小亮看到的数是（）",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#81",
+    "evidence": "小亮看到的数是（）。",
+    "page_no": 1,
+    "cognitive_level": "分析",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0024"
+    ],
+    "next_ids": [
+      "KP-0026"
+    ],
+    "teaching_goal": "理解并能运用“小亮看到的数是（）”解决典型问题",
+    "assessment_weight": 0.0345,
+    "weakness_score": 0.81,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0026",
+    "name": "② 下面右边的三幅图分别是谁看到的？",
+    "chapter": "② 下面右边的三幅图分别是谁看到的？",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#83",
+    "evidence": "② 下面右边的三幅图分别是谁看到的？",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0025"
+    ],
+    "next_ids": [
+      "KP-0027"
+    ],
+    "teaching_goal": "理解并能运用“② 下面右边的三幅图分别是谁看到的？”解决典型问题",
+    "assessment_weight": 0.0289,
+    "weakness_score": 0.62,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0027",
+    "name": "把长方体纸盒剪开，平铺在桌面上",
+    "chapter": "② 下面右边的三幅图分别是谁看到的？",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#87",
+    "evidence": "把长方体纸盒剪开，平铺在桌面上。",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0026"
+    ],
+    "next_ids": [
+      "KP-0028"
+    ],
+    "teaching_goal": "理解并能运用“把长方体纸盒剪开，平铺在桌面上”解决典型问题",
+    "assessment_weight": 0.0249,
+    "weakness_score": 0.44,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0028",
+    "name": "注意：每个面都至少有一条边和其他的面相连",
+    "chapter": "② 下面右边的三幅图分别是谁看到的？",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#88",
+    "evidence": "注意：每个面都至少有一条边和其他的面相连。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0027"
+    ],
+    "next_ids": [
+      "KP-0029"
+    ],
+    "teaching_goal": "理解并能运用“注意：每个面都至少有一条边和其他的面相连”解决典型问题",
+    "assessment_weight": 0.0291,
+    "weakness_score": 0.63,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0029",
+    "name": "（1）需要剪开几条边？想一想，描一描",
+    "chapter": "② 下面右边的三幅图分别是谁看到的？",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#90",
+    "evidence": "（1）需要剪开几条边？想一想，描一描。",
+    "page_no": 1,
+    "cognitive_level": "分析",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0028"
+    ],
+    "next_ids": [
+      "KP-0030"
+    ],
+    "teaching_goal": "理解并能运用“（1）需要剪开几条边？想一想，描一描”解决典型问题",
+    "assessment_weight": 0.0196,
+    "weakness_score": 0.51,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": [
+      "（1）需要剪开几条边？想一想，描一描。"
+    ]
+  },
+  {
+    "kp_id": "KP-0030",
+    "name": "这个纸盒只要剪开一条边就可以了",
+    "chapter": "② 下面右边的三幅图分别是谁看到的？",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#92",
+    "evidence": "这个纸盒只要剪开一条边就可以了。",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0029"
+    ],
+    "next_ids": [
+      "KP-0031"
+    ],
+    "teaching_goal": "理解并能运用“这个纸盒只要剪开一条边就可以了”解决典型问题",
+    "assessment_weight": 0.0201,
+    "weakness_score": 0.85,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0031",
+    "name": "这个纸盒没有开口，需要剪开几条边？",
+    "chapter": "② 下面右边的三幅图分别是谁看到的？",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#98",
+    "evidence": "这个纸盒没有开口，需要剪开几条边？",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0030"
+    ],
+    "next_ids": [
+      "KP-0032"
+    ],
+    "teaching_goal": "理解并能运用“这个纸盒没有开口，需要剪开几条边？”解决典型问题",
+    "assessment_weight": 0.0243,
+    "weakness_score": 0.55,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0032",
+    "name": "（2）剪一剪，说一说",
+    "chapter": "② 下面右边的三幅图分别是谁看到的？",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#99",
+    "evidence": "（2）剪一剪，说一说。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0031"
+    ],
+    "next_ids": [
+      "KP-0033"
+    ],
+    "teaching_goal": "理解并能运用“（2）剪一剪，说一说”解决典型问题",
+    "assessment_weight": 0.0284,
+    "weakness_score": 0.6,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": [
+      "（2）剪一剪，说一说。"
+    ]
+  },
+  {
+    "kp_id": "KP-0033",
+    "name": "都有三组相同的面，每组中的两个面都不相连",
+    "chapter": "② 下面右边的三幅图分别是谁看到的？",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#106",
+    "evidence": "都有三组相同的面，每组中的两个面都不相连。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0032"
+    ],
+    "next_ids": [
+      "KP-0034"
+    ],
+    "teaching_goal": "理解并能运用“都有三组相同的面，每组中的两个面都不相连”解决典型问题",
+    "assessment_weight": 0.0127,
+    "weakness_score": 0.28,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0034",
+    "name": "这两个同样的纸盒，剪开的边不同，得到的图形也不同",
+    "chapter": "② 下面右边的三幅图分别是谁看到的？",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#107",
+    "evidence": "这两个同样的纸盒，剪开的边不同，得到的图形也不同。",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0033"
+    ],
+    "next_ids": [
+      "KP-0035"
+    ],
+    "teaching_goal": "理解并能运用“这两个同样的纸盒，剪开的边不同，得到的图形也不同”解决典型问题",
+    "assessment_weight": 0.0204,
+    "weakness_score": 0.35,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0035",
+    "name": "（3）你能在剪开后的图形上找到原来纸盒上的6个面吗？想一想，说一",
+    "chapter": "② 下面右边的三幅图分别是谁看到的？",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#109",
+    "evidence": "（3）你能在剪开后的图形上找到原来纸盒上的6个面吗？想一想，说一说。",
+    "page_no": 1,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0034"
+    ],
+    "next_ids": [
+      "KP-0036"
+    ],
+    "teaching_goal": "理解并能运用“（3）你能在剪开后的图形上找到原来纸盒上的6个面吗？想一想，说一”解决典型问题",
+    "assessment_weight": 0.0128,
+    "weakness_score": 0.29,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": [
+      "（3）你能在剪开后的图形上找到原来纸盒上的6个面吗？想一想，说一说。"
+    ]
+  },
+  {
+    "kp_id": "KP-0036",
+    "name": "用附页1的图做一个长方体纸盒。先在图中标出从其他几个方向看到的面",
+    "chapter": "做一做",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#118",
+    "evidence": "用附页1的图做一个长方体纸盒。先在图中标出从其他几个方向看到的面，再把它剪下来，围一围，看看标得对不对。",
+    "page_no": 1,
+    "cognitive_level": "探究",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0035"
+    ],
+    "next_ids": [
+      "KP-0037"
+    ],
+    "teaching_goal": "理解并能运用“用附页1的图做一个长方体纸盒。先在图中标出从其他几个方向看到的面”解决典型问题",
+    "assessment_weight": 0.021,
+    "weakness_score": 0.53,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0037",
+    "name": "练习一",
+    "chapter": "练习一",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#120",
+    "evidence": "练习一",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0036"
+    ],
+    "next_ids": [
+      "KP-0038"
+    ],
+    "teaching_goal": "理解并能运用“练习一”解决典型问题",
+    "assessment_weight": 0.0362,
+    "weakness_score": 0.76,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": [
+      "练习一"
+    ]
+  },
+  {
+    "kp_id": "KP-0038",
+    "name": "0 下面各幅图分别是从哪个位置看到的？把相应的序号填在括号里",
+    "chapter": "练习一",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#121",
+    "evidence": "0 下面各幅图分别是从哪个位置看到的？把相应的序号填在括号里。",
+    "page_no": 1,
+    "cognitive_level": "理解",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0037"
+    ],
+    "next_ids": [
+      "KP-0039"
+    ],
+    "teaching_goal": "理解并能运用“0 下面各幅图分别是从哪个位置看到的？把相应的序号填在括号里”解决典型问题",
+    "assessment_weight": 0.023,
+    "weakness_score": 0.32,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0039",
+    "name": "② 右面三名同学正在观察",
+    "chapter": "② 右面三名同学正在观察",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#130",
+    "evidence": "② 右面三名同学正在观察",
+    "page_no": 1,
+    "cognitive_level": "分析",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0038"
+    ],
+    "next_ids": [
+      "KP-0040"
+    ],
+    "teaching_goal": "理解并能运用“② 右面三名同学正在观察”解决典型问题",
+    "assessment_weight": 0.0339,
+    "weakness_score": 0.45,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0040",
+    "name": "你知道长方体和圆柱是如何摆放的吗？",
+    "chapter": "② 右面三名同学正在观察",
+    "source_file": "教材-人民教育出版社-数学-三年级上册.md",
+    "source_ref": "教材-人民教育出版社-数学-三年级上册.md#133",
+    "evidence": "你知道长方体和圆柱是如何摆放的吗？",
+    "page_no": 1,
+    "cognitive_level": "应用",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0039"
+    ],
+    "next_ids": [],
+    "teaching_goal": "理解并能运用“你知道长方体和圆柱是如何摆放的吗？”解决典型问题",
+    "assessment_weight": 0.0295,
+    "weakness_score": 0.72,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  }
+]

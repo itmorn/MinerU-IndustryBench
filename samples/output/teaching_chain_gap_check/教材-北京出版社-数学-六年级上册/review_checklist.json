@@ -1,0 +1,44 @@
+[
+  {
+    "name": "教材解析复核",
+    "description": "确认标题、页码、公式、图表和跨页内容是否被正确保留",
+    "status": "passed",
+    "owner": "teacher_or_reviewer"
+  },
+  {
+    "name": "知识点矩阵复核",
+    "description": "抽查重点知识点是否绑定来源页码、原文证据和章节",
+    "status": "passed",
+    "owner": "teacher_or_reviewer"
+  },
+  {
+    "name": "重点覆盖复核",
+    "description": "重点知识点数量 11，未覆盖数量 0",
+    "status": "passed",
+    "owner": "teacher_or_reviewer"
+  },
+  {
+    "name": "教案复核",
+    "description": "课程单元数量 11，检查课时与教学目标是否合理",
+    "status": "passed",
+    "owner": "teacher_or_reviewer"
+  },
+  {
+    "name": "题目复核",
+    "description": "题目数量 50，检查题干、答案、解析是否一致",
+    "status": "passed",
+    "owner": "teacher_or_reviewer"
+  },
+  {
+    "name": "质量问题处理",
+    "description": "自动校验问题数量 0",
+    "status": "passed",
+    "owner": "teacher_or_reviewer"
+  },
+  {
+    "name": "导出文件复核",
+    "description": "确认 DOCX/PPTX/XLSX/JSON 等成果可打开、可编辑、可追溯",
+    "status": "passed",
+    "owner": "teacher_or_reviewer"
+  }
+]

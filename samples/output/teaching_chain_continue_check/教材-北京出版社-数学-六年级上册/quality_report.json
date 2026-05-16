@@ -1,0 +1,8 @@
+[
+  {
+    "code": "LOW_IMPORTANT_COVERAGE",
+    "severity": "error",
+    "message": "重点知识点覆盖率不足 80%",
+    "target": "question_bank"
+  }
+]

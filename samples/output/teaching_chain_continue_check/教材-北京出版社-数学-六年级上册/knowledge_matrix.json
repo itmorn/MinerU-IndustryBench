@@ -1,0 +1,1210 @@
+[
+  {
+    "kp_id": "KP-0001",
+    "name": "教材-北京出版社-数学-六年级上册",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#1",
+    "evidence": "教材-北京出版社-数学-六年级上册",
+    "page_no": null,
+    "cognitive_level": "应用",
+    "difficulty": "中",
+    "prerequisite_ids": [],
+    "next_ids": [
+      "KP-0002"
+    ],
+    "teaching_goal": "理解并能运用“教材-北京出版社-数学-六年级上册”解决典型问题",
+    "assessment_weight": 0.0209,
+    "weakness_score": 0.73,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0002",
+    "name": "7．北京地铁 5 号线全长约 28 千米，其中高架车站约占全长的",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#6",
+    "evidence": "7．北京地铁 5 号线全长约 28 千米，其中高架车站约占全长的 $\\frac 1 4$ 。高架车站的长度约多少千米？",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0001"
+    ],
+    "next_ids": [
+      "KP-0003"
+    ],
+    "teaching_goal": "理解并能运用“7．北京地铁 5 号线全长约 28 千米，其中高架车站约占全长的”解决典型问题",
+    "assessment_weight": 0.0191,
+    "weakness_score": 0.4,
+    "related_formulas": [
+      "7．北京地铁 5 号线全长约 28 千米，其中高架车站约占全长的 $\\frac 1 4$ 。高架车站的长度约多少千米？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0003",
+    "name": "10．一套两居室住房的总面积是 63 米2 ，其中各部分的面积情",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#9",
+    "evidence": "10．一套两居室住房的总面积是 63 米2 ，其中各部分的面积情况如下表。根据这些数据，你能提出哪些用乘法解答的问题？请列式计算。",
+    "page_no": 11,
+    "cognitive_level": "理解",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0002"
+    ],
+    "next_ids": [
+      "KP-0004"
+    ],
+    "teaching_goal": "理解并能运用“10．一套两居室住房的总面积是 63 米2 ，其中各部分的面积情”解决典型问题",
+    "assessment_weight": 0.0184,
+    "weakness_score": 0.36,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0004",
+    "name": "11．杯子中原来盛有800 毫升水，小华将杯中的水倒出一些后，情",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#11",
+    "evidence": "11．杯子中原来盛有800 毫升水，小华将杯中的水倒出一些后，情况如下图。",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0003"
+    ],
+    "next_ids": [
+      "KP-0005"
+    ],
+    "teaching_goal": "理解并能运用“11．杯子中原来盛有800 毫升水，小华将杯中的水倒出一些后，情”解决典型问题",
+    "assessment_weight": 0.0219,
+    "weakness_score": 0.42,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0005",
+    "name": "教材图片",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#12",
+    "evidence": "教材图片",
+    "page_no": 11,
+    "cognitive_level": "分析",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0004"
+    ],
+    "next_ids": [
+      "KP-0006"
+    ],
+    "teaching_goal": "理解并能运用“教材图片”解决典型问题",
+    "assessment_weight": 0.026,
+    "weakness_score": 0.78,
+    "related_formulas": [],
+    "related_figures": [
+      "教材-北京出版社-数学-六年级上册.md#12"
+    ],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0006",
+    "name": "12．一辆汽车平均每分钟行驶 $\\frac { 5 } { 6 ",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#14",
+    "evidence": "12．一辆汽车平均每分钟行驶 $\\frac { 5 } { 6 }$ 千米。照这样计算，30 分钟可以行驶多少千米？1 小时可以行驶多少千米？",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0005"
+    ],
+    "next_ids": [
+      "KP-0007"
+    ],
+    "teaching_goal": "理解并能运用“12．一辆汽车平均每分钟行驶 $\\frac { 5 } { 6 ”解决典型问题",
+    "assessment_weight": 0.0191,
+    "weakness_score": 0.4,
+    "related_formulas": [
+      "12．一辆汽车平均每分钟行驶 $\\frac { 5 } { 6 }$ 千米。照这样计算，30 分钟可以行驶多少千米？1 小时可以行驶多少千米？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0007",
+    "name": "13．花卉市场上一盆兰花原价 300 元，现在比原价上涨了 $\\",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#15",
+    "evidence": "13．花卉市场上一盆兰花原价 300 元，现在比原价上涨了 $\\frac 1 3$ 。现在买这盆兰花要多花多少元？",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0006"
+    ],
+    "next_ids": [
+      "KP-0008"
+    ],
+    "teaching_goal": "理解并能运用“13．花卉市场上一盆兰花原价 300 元，现在比原价上涨了 $\\”解决典型问题",
+    "assessment_weight": 0.0182,
+    "weakness_score": 0.85,
+    "related_formulas": [
+      "13．花卉市场上一盆兰花原价 300 元，现在比原价上涨了 $\\frac 1 3$ 。现在买这盆兰花要多花多少元？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0008",
+    "name": "14．学校九月份用水 20 吨，十月份用水比九月份节约 $\\fr",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#16",
+    "evidence": "14．学校九月份用水 20 吨，十月份用水比九月份节约 $\\frac 1 4$ 。十月份节约用水多少吨？十月份实际用水多少吨？",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0007"
+    ],
+    "next_ids": [
+      "KP-0009"
+    ],
+    "teaching_goal": "理解并能运用“14．学校九月份用水 20 吨，十月份用水比九月份节约 $\\fr”解决典型问题",
+    "assessment_weight": 0.0219,
+    "weakness_score": 0.42,
+    "related_formulas": [
+      "14．学校九月份用水 20 吨，十月份用水比九月份节约 $\\frac 1 4$ 。十月份节约用水多少吨？十月份实际用水多少吨？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0009",
+    "name": "同学们平均每小时清理这块草坪的 $\\frac { 1 } { 5",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#19",
+    "evidence": "同学们平均每小时清理这块草坪的 $\\frac { 1 } { 5 }$ C",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0008"
+    ],
+    "next_ids": [
+      "KP-0010"
+    ],
+    "teaching_goal": "理解并能运用“同学们平均每小时清理这块草坪的 $\\frac { 1 } { 5”解决典型问题",
+    "assessment_weight": 0.0215,
+    "weakness_score": 0.4,
+    "related_formulas": [
+      "同学们平均每小时清理这块草坪的 $\\frac { 1 } { 5 }$ C"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0010",
+    "name": "照这样计算，2 小时能清理这块草坪的几分之几？ $\\frac 1",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#20",
+    "evidence": "照这样计算，2 小时能清理这块草坪的几分之几？ $\\frac 1 2$ 小时呢？",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0009"
+    ],
+    "next_ids": [
+      "KP-0011"
+    ],
+    "teaching_goal": "理解并能运用“照这样计算，2 小时能清理这块草坪的几分之几？ $\\frac 1”解决典型问题",
+    "assessment_weight": 0.0207,
+    "weakness_score": 0.72,
+    "related_formulas": [
+      "照这样计算，2 小时能清理这块草坪的几分之几？ $\\frac 1 2$ 小时呢？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0011",
+    "name": "求 2 小时清理这块草坪的几分之几，可以用乘法计算",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#21",
+    "evidence": "求 2 小时清理这块草坪的几分之几，可以用乘法计算。",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0010"
+    ],
+    "next_ids": [
+      "KP-0012"
+    ],
+    "teaching_goal": "理解并能运用“求 2 小时清理这块草坪的几分之几，可以用乘法计算”解决典型问题",
+    "assessment_weight": 0.0186,
+    "weakness_score": 0.89,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0012",
+    "name": "求 $\\frac 1 2$ 小时能清理这块草坪的几分之几，就是求",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#27",
+    "evidence": "求 $\\frac 1 2$ 小时能清理这块草坪的几分之几，就是求 1 小时工作量 $\\left( \\frac { 1 } { 5 } \\right)$ 的 $\\frac 1 2$ 是多少，也可以用乘法计算。",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0011"
+    ],
+    "next_ids": [
+      "KP-0013"
+    ],
+    "teaching_goal": "理解并能运用“求 $\\frac 1 2$ 小时能清理这块草坪的几分之几，就是求”解决典型问题",
+    "assessment_weight": 0.0223,
+    "weakness_score": 0.44,
+    "related_formulas": [
+      "求 $\\frac 1 2$ 小时能清理这块草坪的几分之几，就是求 1 小时工作量 $\\left( \\frac { 1 } { 5 } \\right)$ 的 $\\frac 1 2$ 是多少，也可以用乘法计算。"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0013",
+    "name": "我来折一折，画一画",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#32",
+    "evidence": "我来折一折，画一画。",
+    "page_no": 11,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0012"
+    ],
+    "next_ids": [
+      "KP-0014"
+    ],
+    "teaching_goal": "理解并能运用“我来折一折，画一画”解决典型问题",
+    "assessment_weight": 0.011,
+    "weakness_score": 0.25,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0014",
+    "name": "求 $\\frac { 1 } { 5 }$ 的 $\\frac 1",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#37",
+    "evidence": "求 $\\frac { 1 } { 5 }$ 的 $\\frac 1 2$ 就是把 $\\frac { 1 } { 5 }$ 平均分成2份，求这样的1份；也就是把单位“1”平均分成（5×2）份，求这样的1份。",
+    "page_no": 11,
+    "cognitive_level": "理解",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0013"
+    ],
+    "next_ids": [
+      "KP-0015"
+    ],
+    "teaching_goal": "理解并能运用“求 $\\frac { 1 } { 5 }$ 的 $\\frac 1”解决典型问题",
+    "assessment_weight": 0.0184,
+    "weakness_score": 0.36,
+    "related_formulas": [
+      "求 $\\frac { 1 } { 5 }$ 的 $\\frac 1 2$ 就是把 $\\frac { 1 } { 5 }$ 平均分成2份，求这样的1份；也就是把单位“1”平均分成（5×2）份，求这样的1份。"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0015",
+    "name": "这块草坪的 $\\frac { 1 } { 5 }$ $\\frac",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#38",
+    "evidence": "这块草坪的 $\\frac { 1 } { 5 }$ $\\frac { 1 } { 5 }$ 的 $\\frac 1 2$ 是这块草坪的 $\\frac { 1 } { 1 0 }$",
+    "page_no": 11,
+    "cognitive_level": "分析",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0014"
+    ],
+    "next_ids": [
+      "KP-0016"
+    ],
+    "teaching_goal": "理解并能运用“这块草坪的 $\\frac { 1 } { 5 }$ $\\frac”解决典型问题",
+    "assessment_weight": 0.014,
+    "weakness_score": 0.5,
+    "related_formulas": [
+      "这块草坪的 $\\frac { 1 } { 5 }$ $\\frac { 1 } { 5 }$ 的 $\\frac 1 2$ 是这块草坪的 $\\frac { 1 } { 1 0 }$"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0016",
+    "name": "答：2 小时能清理这块草坪的 $\\frac { 2 } { 5 ",
+    "chapter": "",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#42",
+    "evidence": "答：2 小时能清理这块草坪的 $\\frac { 2 } { 5 }$ $\\frac 1 2$ 小时能清理这块草坪的 $\\frac { 1 } { 1 0 }$ 。",
+    "page_no": 11,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0015"
+    ],
+    "next_ids": [
+      "KP-0017"
+    ],
+    "teaching_goal": "理解并能运用“答：2 小时能清理这块草坪的 $\\frac { 2 } { 5 ”解决典型问题",
+    "assessment_weight": 0.011,
+    "weakness_score": 0.25,
+    "related_formulas": [
+      "答：2 小时能清理这块草坪的 $\\frac { 2 } { 5 }$ $\\frac 1 2$ 小时能清理这块草坪的 $\\frac { 1 } { 1 0 }$ 。"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0017",
+    "name": "议一议",
+    "chapter": "议一议",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#43",
+    "evidence": "议一议",
+    "page_no": 11,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0016"
+    ],
+    "next_ids": [
+      "KP-0018"
+    ],
+    "teaching_goal": "理解并能运用“议一议”解决典型问题",
+    "assessment_weight": 0.0146,
+    "weakness_score": 0.28,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0018",
+    "name": "分数乘分数怎样计算？",
+    "chapter": "议一议",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#44",
+    "evidence": "分数乘分数怎样计算？",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0017"
+    ],
+    "next_ids": [
+      "KP-0019"
+    ],
+    "teaching_goal": "理解并能运用“分数乘分数怎样计算？”解决典型问题",
+    "assessment_weight": 0.0271,
+    "weakness_score": 0.57,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0019",
+    "name": "分数乘分数，用分子相乘的积作分子，分母相乘的积作分母",
+    "chapter": "议一议",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#45",
+    "evidence": "分数乘分数，用分子相乘的积作分子，分母相乘的积作分母。",
+    "page_no": 11,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0018"
+    ],
+    "next_ids": [
+      "KP-0020"
+    ],
+    "teaching_goal": "理解并能运用“分数乘分数，用分子相乘的积作分子，分母相乘的积作分母”解决典型问题",
+    "assessment_weight": 0.0195,
+    "weakness_score": 0.69,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0020",
+    "name": "练 习 二",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#47",
+    "evidence": "练 习 二",
+    "page_no": 11,
+    "cognitive_level": "分析",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0019"
+    ],
+    "next_ids": [
+      "KP-0021"
+    ],
+    "teaching_goal": "理解并能运用“练 习 二”解决典型问题",
+    "assessment_weight": 0.0134,
+    "weakness_score": 0.48,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0021",
+    "name": "1．把一个正方形平均分成 9 份（如下图），先涂色表示 2 个 ",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#48",
+    "evidence": "1．把一个正方形平均分成 9 份（如下图），先涂色表示 2 个 $\\frac { 2 } { 9 }$ ，再用算式表示涂色部分占这个正方形的几分之几。",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0020"
+    ],
+    "next_ids": [
+      "KP-0022"
+    ],
+    "teaching_goal": "理解并能运用“1．把一个正方形平均分成 9 份（如下图），先涂色表示 2 个 ”解决典型问题",
+    "assessment_weight": 0.0184,
+    "weakness_score": 0.38,
+    "related_formulas": [
+      "1．把一个正方形平均分成 9 份（如下图），先涂色表示 2 个 $\\frac { 2 } { 9 }$ ，再用算式表示涂色部分占这个正方形的几分之几。"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0022",
+    "name": "2．先在图中画斜线表示计算结果，再填空",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#50",
+    "evidence": "2．先在图中画斜线表示计算结果，再填空。",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0021"
+    ],
+    "next_ids": [
+      "KP-0023"
+    ],
+    "teaching_goal": "理解并能运用“2．先在图中画斜线表示计算结果，再填空”解决典型问题",
+    "assessment_weight": 0.0211,
+    "weakness_score": 0.4,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0023",
+    "name": "4．一个正方形的边长是 $\\frac 1 2$ 米，它的周长是多",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#98",
+    "evidence": "4．一个正方形的边长是 $\\frac 1 2$ 米，它的周长是多少米？面积是多少平方米？",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0022"
+    ],
+    "next_ids": [
+      "KP-0024"
+    ],
+    "teaching_goal": "理解并能运用“4．一个正方形的边长是 $\\frac 1 2$ 米，它的周长是多”解决典型问题",
+    "assessment_weight": 0.0252,
+    "weakness_score": 0.76,
+    "related_formulas": [
+      "4．一个正方形的边长是 $\\frac 1 2$ 米，它的周长是多少米？面积是多少平方米？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0024",
+    "name": "5．一块长方形的塑料板，长 $\\frac { 4 } { 5 }",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#99",
+    "evidence": "5．一块长方形的塑料板，长 $\\frac { 4 } { 5 }$ 米，宽 $\\frac { 3 } { 4 }$ 米。它的面积是多少平方米？",
+    "page_no": 11,
+    "cognitive_level": "分析",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0023"
+    ],
+    "next_ids": [
+      "KP-0025"
+    ],
+    "teaching_goal": "理解并能运用“5．一块长方形的塑料板，长 $\\frac { 4 } { 5 }”解决典型问题",
+    "assessment_weight": 0.0133,
+    "weakness_score": 0.47,
+    "related_formulas": [
+      "5．一块长方形的塑料板，长 $\\frac { 4 } { 5 }$ 米，宽 $\\frac { 3 } { 4 }$ 米。它的面积是多少平方米？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0025",
+    "name": "6．假期里，学校粉刷楼道墙壁",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#100",
+    "evidence": "6．假期里，学校粉刷楼道墙壁。",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0024"
+    ],
+    "next_ids": [
+      "KP-0026"
+    ],
+    "teaching_goal": "理解并能运用“6．假期里，学校粉刷楼道墙壁”解决典型问题",
+    "assessment_weight": 0.0185,
+    "weakness_score": 0.39,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0026",
+    "name": "我每小时可以粉刷这面墙的 $\\frac { 2 } { 9 }$",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#101",
+    "evidence": "我每小时可以粉刷这面墙的 $\\frac { 2 } { 9 }$ 。",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0025"
+    ],
+    "next_ids": [
+      "KP-0027"
+    ],
+    "teaching_goal": "理解并能运用“我每小时可以粉刷这面墙的 $\\frac { 2 } { 9 }$”解决典型问题",
+    "assessment_weight": 0.0207,
+    "weakness_score": 0.74,
+    "related_formulas": [
+      "我每小时可以粉刷这面墙的 $\\frac { 2 } { 9 }$ 。"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0027",
+    "name": "$\\frac { 3 } { 4 }$ 小时可以粉刷这面墙的几分",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#103",
+    "evidence": "$\\frac { 3 } { 4 }$ 小时可以粉刷这面墙的几分之几？",
+    "page_no": 11,
+    "cognitive_level": "识记",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0026"
+    ],
+    "next_ids": [
+      "KP-0028"
+    ],
+    "teaching_goal": "理解并能运用“$\\frac { 3 } { 4 }$ 小时可以粉刷这面墙的几分”解决典型问题",
+    "assessment_weight": 0.0223,
+    "weakness_score": 0.6,
+    "related_formulas": [
+      "$\\frac { 3 } { 4 }$ 小时可以粉刷这面墙的几分之几？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0028",
+    "name": "7．一个果园，全部果树的 $\\frac { 3 } { 8 }$",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#104",
+    "evidence": "7．一个果园，全部果树的 $\\frac { 3 } { 8 }$ 是苹果树，苹果树中的 $\\frac 1 3$ 是红富士苹果树。红富士苹果树占全部果树的几分之几？",
+    "page_no": 11,
+    "cognitive_level": "理解",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0027"
+    ],
+    "next_ids": [
+      "KP-0029"
+    ],
+    "teaching_goal": "理解并能运用“7．一个果园，全部果树的 $\\frac { 3 } { 8 }$”解决典型问题",
+    "assessment_weight": 0.0261,
+    "weakness_score": 0.65,
+    "related_formulas": [
+      "7．一个果园，全部果树的 $\\frac { 3 } { 8 }$ 是苹果树，苹果树中的 $\\frac 1 3$ 是红富士苹果树。红富士苹果树占全部果树的几分之几？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0029",
+    "name": "8． （1）一箱货物重 $\\frac { 1 } { 5 }$ ",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#105",
+    "evidence": "8． （1）一箱货物重 $\\frac { 1 } { 5 }$ 吨，3 箱同样的货物重多少吨？",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0028"
+    ],
+    "next_ids": [
+      "KP-0030"
+    ],
+    "teaching_goal": "理解并能运用“8． （1）一箱货物重 $\\frac { 1 } { 5 }$ ”解决典型问题",
+    "assessment_weight": 0.0174,
+    "weakness_score": 0.52,
+    "related_formulas": [
+      "8． （1）一箱货物重 $\\frac { 1 } { 5 }$ 吨，3 箱同样的货物重多少吨？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0030",
+    "name": "（2）一箱货物重200 千克， $\\frac { 3 } { 4",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#106",
+    "evidence": "（2）一箱货物重200 千克， $\\frac { 3 } { 4 }$ 箱重多少千克？",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0029"
+    ],
+    "next_ids": [
+      "KP-0031"
+    ],
+    "teaching_goal": "理解并能运用“（2）一箱货物重200 千克， $\\frac { 3 } { 4”解决典型问题",
+    "assessment_weight": 0.0219,
+    "weakness_score": 0.44,
+    "related_formulas": [
+      "（2）一箱货物重200 千克， $\\frac { 3 } { 4 }$ 箱重多少千克？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0031",
+    "name": "（3）一箱货物重 $\\frac { 1 } { 5 }$ 吨， ",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#107",
+    "evidence": "（3）一箱货物重 $\\frac { 1 } { 5 }$ 吨， $\\frac { 3 } { 4 }$ 箱重多少吨？",
+    "page_no": 11,
+    "cognitive_level": "分析",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0030"
+    ],
+    "next_ids": [
+      "KP-0032"
+    ],
+    "teaching_goal": "理解并能运用“（3）一箱货物重 $\\frac { 1 } { 5 }$ 吨， ”解决典型问题",
+    "assessment_weight": 0.0131,
+    "weakness_score": 0.45,
+    "related_formulas": [
+      "（3）一箱货物重 $\\frac { 1 } { 5 }$ 吨， $\\frac { 3 } { 4 }$ 箱重多少吨？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0032",
+    "name": "9．先计算，再比较积和第一个因数的大小。你发现了什么规律？",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#108",
+    "evidence": "9．先计算，再比较积和第一个因数的大小。你发现了什么规律？",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0031"
+    ],
+    "next_ids": [
+      "KP-0033"
+    ],
+    "teaching_goal": "理解并能运用“9．先计算，再比较积和第一个因数的大小。你发现了什么规律？”解决典型问题",
+    "assessment_weight": 0.03,
+    "weakness_score": 0.84,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0033",
+    "name": "10．在 里填上“＞”“＜”或“=”",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#115",
+    "evidence": "10．在 里填上“＞”“＜”或“=”。",
+    "page_no": 11,
+    "cognitive_level": "识记",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0032"
+    ],
+    "next_ids": [
+      "KP-0034"
+    ],
+    "teaching_goal": "理解并能运用“10．在 里填上“＞”“＜”或“=””解决典型问题",
+    "assessment_weight": 0.0143,
+    "weakness_score": 0.31,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0034",
+    "name": "12．煤炭是重要的能源。我国现已探明的煤炭储量约 7000 亿吨",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#129",
+    "evidence": "12．煤炭是重要的能源。我国现已探明的煤炭储量约 7000 亿吨，其中山西的储量约占全国的 $\\frac { 3 } { 1 0 }$ ，内蒙古的储量约占全国的 $\\frac 1 4$ 。山西和内蒙古的储量各约多少亿吨？",
+    "page_no": 11,
+    "cognitive_level": "分析",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0033"
+    ],
+    "next_ids": [
+      "KP-0035"
+    ],
+    "teaching_goal": "理解并能运用“12．煤炭是重要的能源。我国现已探明的煤炭储量约 7000 亿吨”解决典型问题",
+    "assessment_weight": 0.0257,
+    "weakness_score": 0.79,
+    "related_formulas": [
+      "12．煤炭是重要的能源。我国现已探明的煤炭储量约 7000 亿吨，其中山西的储量约占全国的 $\\frac { 3 } { 1 0 }$ ，内蒙古的储量约占全国的 $\\frac 1 4$ 。山西和内蒙古的储量各约多少亿吨？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0035",
+    "name": "13．一辆汽车行驶1 千米耗油 $\\frac { 1 } { 1",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#130",
+    "evidence": "13．一辆汽车行驶1 千米耗油 $\\frac { 1 } { 1 2 }$ 升。照这样计算，行驶 $\\frac { 4 } { 5 }$ 千米耗油多少升？行驶30 千米呢？",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0034"
+    ],
+    "next_ids": [
+      "KP-0036"
+    ],
+    "teaching_goal": "理解并能运用“13．一辆汽车行驶1 千米耗油 $\\frac { 1 } { 1”解决典型问题",
+    "assessment_weight": 0.0203,
+    "weakness_score": 0.71,
+    "related_formulas": [
+      "13．一辆汽车行驶1 千米耗油 $\\frac { 1 } { 1 2 }$ 升。照这样计算，行驶 $\\frac { 4 } { 5 }$ 千米耗油多少升？行驶30 千米呢？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0036",
+    "name": "14．黄豆的部分成分如下表",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#131",
+    "evidence": "14．黄豆的部分成分如下表。",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0035"
+    ],
+    "next_ids": [
+      "KP-0037"
+    ],
+    "teaching_goal": "理解并能运用“14．黄豆的部分成分如下表”解决典型问题",
+    "assessment_weight": 0.03,
+    "weakness_score": 0.84,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0037",
+    "name": "$\\frac { 5 } { 8 }$ 千克黄豆中，以上成分的含",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#133",
+    "evidence": "$\\frac { 5 } { 8 }$ 千克黄豆中，以上成分的含量各是多少千克？",
+    "page_no": 11,
+    "cognitive_level": "识记",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0036"
+    ],
+    "next_ids": [
+      "KP-0038"
+    ],
+    "teaching_goal": "理解并能运用“$\\frac { 5 } { 8 }$ 千克黄豆中，以上成分的含”解决典型问题",
+    "assessment_weight": 0.0109,
+    "weakness_score": 0.27,
+    "related_formulas": [
+      "$\\frac { 5 } { 8 }$ 千克黄豆中，以上成分的含量各是多少千克？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0038",
+    "name": "15．一本故事书共 210 页，李飞第一天读了这本书的 $\\fr",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#134",
+    "evidence": "15．一本故事书共 210 页，李飞第一天读了这本书的 $\\frac { 2 } { 7 }$ ，第二天读了这本书的 $\\frac { 3 } { 1 0 }$ 。李飞第一、二天各读了多少页？第三天他应从第几页读起？",
+    "page_no": 11,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0037"
+    ],
+    "next_ids": [
+      "KP-0039"
+    ],
+    "teaching_goal": "理解并能运用“15．一本故事书共 210 页，李飞第一天读了这本书的 $\\fr”解决典型问题",
+    "assessment_weight": 0.0161,
+    "weakness_score": 0.7,
+    "related_formulas": [
+      "15．一本故事书共 210 页，李飞第一天读了这本书的 $\\frac { 2 } { 7 }$ ，第二天读了这本书的 $\\frac { 3 } { 1 0 }$ 。李飞第一、二天各读了多少页？第三天他应从第几页读起？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0039",
+    "name": "鸽子的孵化期是多少天？",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#137",
+    "evidence": "鸽子的孵化期是多少天？",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0038"
+    ],
+    "next_ids": [
+      "KP-0040"
+    ],
+    "teaching_goal": "理解并能运用“鸽子的孵化期是多少天？”解决典型问题",
+    "assessment_weight": 0.0173,
+    "weakness_score": 0.51,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0040",
+    "name": "30 天相当于鹅的 $\\frac { 7 } { 1 0 }$",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#139",
+    "evidence": "30 天相当于鹅的 $\\frac { 7 } { 1 0 }$",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0039"
+    ],
+    "next_ids": [
+      "KP-0041"
+    ],
+    "teaching_goal": "理解并能运用“30 天相当于鹅的 $\\frac { 7 } { 1 0 }$”解决典型问题",
+    "assessment_weight": 0.0209,
+    "weakness_score": 0.75,
+    "related_formulas": [
+      "30 天相当于鹅的 $\\frac { 7 } { 1 0 }$"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0041",
+    "name": "（1）鸡的孵化期是多少天？ $3 0 \\times \\frac ",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#143",
+    "evidence": "（1）鸡的孵化期是多少天？ $3 0 \\times \\frac { 7 } { 1 0 } = 2 1 ( \\mathcal { F } )$",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0040"
+    ],
+    "next_ids": [
+      "KP-0042"
+    ],
+    "teaching_goal": "理解并能运用“（1）鸡的孵化期是多少天？ $3 0 \\times \\frac ”解决典型问题",
+    "assessment_weight": 0.0203,
+    "weakness_score": 0.71,
+    "related_formulas": [
+      "（1）鸡的孵化期是多少天？ $3 0 \\times \\frac { 7 } { 1 0 } = 2 1 ( \\mathcal { F } )$"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0042",
+    "name": "（2）鸽子的孵化期是多少天？ $2 1 \\times \\frac",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#144",
+    "evidence": "（2）鸽子的孵化期是多少天？ $2 1 \\times \\frac { 6 } { 7 } = 1 8 ( \\mathcal { F } )$",
+    "page_no": 11,
+    "cognitive_level": "分析",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0041"
+    ],
+    "next_ids": [
+      "KP-0043"
+    ],
+    "teaching_goal": "理解并能运用“（2）鸽子的孵化期是多少天？ $2 1 \\times \\frac”解决典型问题",
+    "assessment_weight": 0.0133,
+    "weakness_score": 0.47,
+    "related_formulas": [
+      "（2）鸽子的孵化期是多少天？ $2 1 \\times \\frac { 6 } { 7 } = 1 8 ( \\mathcal { F } )$"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0043",
+    "name": "也可以列综合算式计算",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#146",
+    "evidence": "也可以列综合算式计算。",
+    "page_no": 11,
+    "cognitive_level": "理解",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0042"
+    ],
+    "next_ids": [
+      "KP-0044"
+    ],
+    "teaching_goal": "理解并能运用“也可以列综合算式计算”解决典型问题",
+    "assessment_weight": 0.0144,
+    "weakness_score": 0.32,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0044",
+    "name": "答：鸽子的孵化期是 $\\sqsubset$ 天",
+    "chapter": "练 习 二",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#151",
+    "evidence": "答：鸽子的孵化期是 $\\sqsubset$ 天。",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0043"
+    ],
+    "next_ids": [
+      "KP-0045"
+    ],
+    "teaching_goal": "理解并能运用“答：鸽子的孵化期是 $\\sqsubset$ 天”解决典型问题",
+    "assessment_weight": 0.0179,
+    "weakness_score": 0.85,
+    "related_formulas": [
+      "答：鸽子的孵化期是 $\\sqsubset$ 天。"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0045",
+    "name": "练一练",
+    "chapter": "练一练",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#152",
+    "evidence": "练一练",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "中高",
+    "prerequisite_ids": [
+      "KP-0044"
+    ],
+    "next_ids": [
+      "KP-0046"
+    ],
+    "teaching_goal": "理解并能运用“练一练”解决典型问题",
+    "assessment_weight": 0.0333,
+    "weakness_score": 0.75,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0046",
+    "name": "①孵化期：昆虫、鱼类、 $\\underline { { \\hat",
+    "chapter": "练一练",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#162",
+    "evidence": "①孵化期：昆虫、鱼类、 $\\underline { { \\hat { \\mathbb { H } } } }$ 类或爬行动物的卵在一定的条件下变成幼虫或小动物所需要的时间。",
+    "page_no": 11,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0045"
+    ],
+    "next_ids": [
+      "KP-0047"
+    ],
+    "teaching_goal": "理解并能运用“①孵化期：昆虫、鱼类、 $\\underline { { \\hat”解决典型问题",
+    "assessment_weight": 0.0211,
+    "weakness_score": 0.66,
+    "related_formulas": [
+      "①孵化期：昆虫、鱼类、 $\\underline { { \\hat { \\mathbb { H } } } }$ 类或爬行动物的卵在一定的条件下变成幼虫或小动物所需要的时间。"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0047",
+    "name": "练 习 三",
+    "chapter": "练 习 三",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#163",
+    "evidence": "练 习 三",
+    "page_no": 11,
+    "cognitive_level": "应用",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0046"
+    ],
+    "next_ids": [
+      "KP-0048"
+    ],
+    "teaching_goal": "理解并能运用“练 习 三”解决典型问题",
+    "assessment_weight": 0.0255,
+    "weakness_score": 0.41,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0048",
+    "name": "1．计算下面各题",
+    "chapter": "练 习 三",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#164",
+    "evidence": "1．计算下面各题。",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "中",
+    "prerequisite_ids": [
+      "KP-0047"
+    ],
+    "next_ids": [
+      "KP-0049"
+    ],
+    "teaching_goal": "理解并能运用“1．计算下面各题”解决典型问题",
+    "assessment_weight": 0.0204,
+    "weakness_score": 0.51,
+    "related_formulas": [],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0049",
+    "name": "3．新雅小区新建一批楼房，其中两居室有 240 套，三居室的套数",
+    "chapter": "练 习 三",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#168",
+    "evidence": "3．新雅小区新建一批楼房，其中两居室有 240 套，三居室的套数是两居室的$\\frac { 3 } { 5 }$ ，一居室的套数是三居室的 $\\frac { 2 } { 3 }$ 。新雅小区一居室有多少套？",
+    "page_no": 11,
+    "cognitive_level": "探究",
+    "difficulty": "高",
+    "prerequisite_ids": [
+      "KP-0048"
+    ],
+    "next_ids": [
+      "KP-0050"
+    ],
+    "teaching_goal": "理解并能运用“3．新雅小区新建一批楼房，其中两居室有 240 套，三居室的套数”解决典型问题",
+    "assessment_weight": 0.0344,
+    "weakness_score": 0.85,
+    "related_formulas": [
+      "3．新雅小区新建一批楼房，其中两居室有 240 套，三居室的套数是两居室的$\\frac { 3 } { 5 }$ ，一居室的套数是三居室的 $\\frac { 2 } { 3 }$ 。新雅小区一居室有多少套？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  },
+  {
+    "kp_id": "KP-0050",
+    "name": "4．一间长方体形仓库从里面量长9 米，宽6 米，高 $\\frac",
+    "chapter": "练 习 三",
+    "source_file": "教材-北京出版社-数学-六年级上册.md",
+    "source_ref": "教材-北京出版社-数学-六年级上册.md#169",
+    "evidence": "4．一间长方体形仓库从里面量长9 米，宽6 米，高 $\\frac { 7 } { 2 }$ 米。这间仓库的容积是多少立方米？",
+    "page_no": 11,
+    "cognitive_level": "理解",
+    "difficulty": "低",
+    "prerequisite_ids": [
+      "KP-0049"
+    ],
+    "next_ids": [],
+    "teaching_goal": "理解并能运用“4．一间长方体形仓库从里面量长9 米，宽6 米，高 $\\frac”解决典型问题",
+    "assessment_weight": 0.0186,
+    "weakness_score": 0.7,
+    "related_formulas": [
+      "4．一间长方体形仓库从里面量长9 米，宽6 米，高 $\\frac { 7 } { 2 }$ 米。这间仓库的容积是多少立方米？"
+    ],
+    "related_figures": [],
+    "related_examples": []
+  }
+]

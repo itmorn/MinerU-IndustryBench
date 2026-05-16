@@ -1,0 +1,5 @@
+项目源码仓库：
+https://github.com/itmorn/MinerU-IndustryBench
+
+仓库标识：
+itmorn/MinerU-IndustryBench

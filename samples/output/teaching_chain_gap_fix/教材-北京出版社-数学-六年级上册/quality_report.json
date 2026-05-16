@@ -1,0 +1,8 @@
+[
+  {
+    "code": "LOW_TOTAL_COVERAGE",
+    "severity": "warning",
+    "message": "题目覆盖的知识点比例偏低",
+    "target": "question_bank"
+  }
+]

@@ -1,0 +1,65 @@
+from __future__ import annotations
+
+
+FEATURES = [
+    ("文件输入", "cli.py/api.py", "支持单文件、目录批量、API 请求"),
+    ("格式识别", "markdown_parser.py", "从文件名和内容推断出版社、学科、年级"),
+    ("任务编号", "tasking.py", "每次运行生成 task_id"),
+    ("元数据登记", "models.py/markdown_parser.py", "Document metadata"),
+    ("DocJSON 解析", "markdown_parser.py", "Markdown 转结构化 Document"),
+    ("页面块抽取", "markdown_parser.py", "抽取 title/paragraph/formula/table/image"),
+    ("标题层级", "markdown_parser.py", "识别 Markdown 标题层级"),
+    ("正文段落", "markdown_parser.py", "保留阅读顺序"),
+    ("公式识别", "markdown_parser.py/knowledge.py", "公式块标记并绑定知识点"),
+    ("表格识别", "markdown_parser.py", "Markdown 表格标记"),
+    ("图片识别", "markdown_parser.py/knowledge.py", "图片占位符和来源绑定"),
+    ("页码关联", "markdown_parser.py", "识别 MinerU 分页标题"),
+    ("置信度标记", "markdown_parser.py", "为块设置 confidence"),
+    ("章节树", "knowledge.py", "按标题维护章节归属"),
+    ("知识点抽取", "knowledge.py", "规则抽取候选知识点"),
+    ("概念定义识别", "knowledge.py", "识别定义/性质/规律"),
+    ("公式定理绑定", "knowledge.py", "related_formulas"),
+    ("例题习题绑定", "knowledge.py", "related_examples"),
+    ("图表语义绑定", "knowledge.py", "related_figures"),
+    ("先修关系", "knowledge.py", "prerequisite_ids/next_ids"),
+    ("重难点标注", "knowledge.py", "difficulty/assessment_weight"),
+    ("能力目标映射", "knowledge.py", "teaching_goal"),
+    ("知识点权重", "knowledge.py", "assessment_weight"),
+    ("学情解析", "student_profile.py", "docx/txt 学情读取"),
+    ("薄弱点识别", "student_profile.py", "关键词与默认学科画像"),
+    ("学习时间约束", "student_profile.py/planner.py", "weekly_hours 影响课时"),
+    ("课程大纲", "planner.py", "TeachingPlan"),
+    ("课时规划", "planner.py", "LessonUnit hours"),
+    ("教案生成", "generator.py/exporters.py", "Markdown + DOCX"),
+    ("测评蓝图", "planner.py/generator.py", "权重驱动题目选择"),
+    ("PPT 脚本", "generator.py", "按课时生成 slide 脚本"),
+    ("PPTX 导出", "exporters.py", "最小可打开 PPTX"),
+    ("课后作业", "generator.py/exporters.py", "homework.docx"),
+    ("测试试卷", "generator.py/exporters.py", "exam.docx"),
+    ("答案解析", "generator.py", "每题 answer/analysis"),
+    ("教师讲解稿", "generator.py/exporters.py", "teacher_script.md/docx/pdf"),
+    ("板书设计", "generator.py/exporters.py", "blackboard_design.md/docx/pdf"),
+    ("覆盖率报告", "validator.py/exporters.py", "CSV/XLSX"),
+    ("难度校验", "validator.py", "difficulty 分布可扩展"),
+    ("题型校验", "validator.py", "题型比例检查"),
+    ("重复题检测", "validator.py", "重复题干检测"),
+    ("质量报告", "pipeline.py/exporters.py", "quality_report.json"),
+    ("多格式交付", "exporters.py", "JSON/MD/DOCX/PPTX/CSV/XLSX"),
+    ("RESTful API", "api.py", "health/build/batch/state"),
+    ("Web Demo", "api.py", "GET / 控制台说明页"),
+    ("任务日志", "tasking.py", "task_state.json 记录阶段事件"),
+    ("学科配置", "config.py/configs/subject_config.json", "学科认知层级、题型、权重策略可配置"),
+    ("模板管理", "templates.py/templates/standard.txt", "教学风格、PPT、作业、试卷策略可替换"),
+    ("知识点向量索引", "vector_index.py", "生成可替换为向量库的检索索引"),
+    ("人工审核闭环", "review.py", "输出教师复核清单"),
+    ("HTML 资源包", "exporters.py", "resource_package.html 汇总预览"),
+    ("PDF 交付", "exporters.py", "教案、作业、试卷 PDF 输出"),
+    ("Docker 部署", "Dockerfile/docker-compose.yml", "可容器化启动 API 服务"),
+]
+
+
+def feature_rows() -> list[dict[str, str]]:
+    return [
+        {"feature": feature, "module": module, "status": "implemented", "note": note}
+        for feature, module, note in FEATURES
+    ]

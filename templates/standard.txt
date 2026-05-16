@@ -1,0 +1,4 @@
+teaching_style: 目标导向、讲练结合、分层反馈
+ppt_theme: 清晰标题、教材证据、关键步骤、课堂反馈
+homework_policy: 基础题 60%，提升题 30%，拓展题 10%
+exam_policy: 覆盖重点知识点，控制题型和难度分布

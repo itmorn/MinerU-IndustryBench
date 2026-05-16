@@ -1,0 +1,60 @@
+{
+  "task_id": "20260516131644-教材-北京出版社-数学-六年级上册-b15e62e7",
+  "status": "completed",
+  "input_path": "samples/output/textbooks_md/教材-北京出版社-数学-六年级上册.md",
+  "output_dir": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册",
+  "current_stage": "completed",
+  "started_at": "2026-05-16 13:16:44",
+  "finished_at": "2026-05-16 13:16:45",
+  "error": null,
+  "events": [
+    {
+      "ts": "2026-05-16 13:16:44",
+      "stage": "created",
+      "status": "running",
+      "message": "任务已创建"
+    },
+    {
+      "ts": "2026-05-16 13:16:45",
+      "stage": "completed",
+      "status": "completed",
+      "message": "任务完成"
+    }
+  ],
+  "result": {
+    "document_id": "教材-北京出版社-数学-六年级上册",
+    "files": {
+      "docjson": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/docjson.json",
+      "knowledge_matrix": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/knowledge_matrix.json",
+      "course_outline": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/course_outline.json",
+      "lesson_plan_md": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/lesson_plan.md",
+      "ppt_script_md": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/ppt_script.md",
+      "question_bank_md": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/question_bank.md",
+      "question_bank_json": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/question_bank.json",
+      "teacher_script_md": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/teacher_script.md",
+      "blackboard_design_md": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/blackboard_design.md",
+      "lesson_plan_docx": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/lesson_plan.docx",
+      "homework_docx": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/homework.docx",
+      "exam_docx": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/exam.docx",
+      "answer_key_docx": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/answer_key.docx",
+      "teacher_script_docx": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/teacher_script.docx",
+      "blackboard_design_docx": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/blackboard_design.docx",
+      "lesson_plan_pdf": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/lesson_plan.pdf",
+      "homework_pdf": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/homework.pdf",
+      "exam_pdf": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/exam.pdf",
+      "answer_key_pdf": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/answer_key.pdf",
+      "teacher_script_pdf": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/teacher_script.pdf",
+      "blackboard_design_pdf": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/blackboard_design.pdf",
+      "coverage_csv": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/coverage_report.csv",
+      "coverage_xlsx": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/coverage_report.xlsx",
+      "pptx": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/courseware.pptx",
+      "quality_report": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/quality_report.json",
+      "review_checklist": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/review_checklist.json",
+      "vector_index": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/knowledge_vector_index.json",
+      "template_config": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/template_config.json",
+      "summary_html": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/resource_package.html",
+      "run_summary": "samples/output/teaching_chain_refactor_check/教材-北京出版社-数学-六年级上册/run_summary.json",
+      "elapsed_seconds": "0.04"
+    }
+  }
+}

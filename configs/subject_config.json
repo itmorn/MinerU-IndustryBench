@@ -1,0 +1,26 @@
+{
+  "数学": {
+    "subject": "数学",
+    "cognitive_levels": ["识记", "理解", "应用", "分析", "探究"],
+    "difficulties": ["低", "中", "中高", "高"],
+    "question_types": ["选择题", "填空题", "判断题", "解答题"],
+    "default_weak_topics": ["计算", "应用题", "图形与空间"],
+    "assessment_policy": {
+      "weakness": 0.45,
+      "difficulty": 0.35,
+      "chapter_balance": 0.2
+    }
+  },
+  "语文": {
+    "subject": "语文",
+    "cognitive_levels": ["识记", "理解", "赏析", "表达", "迁移"],
+    "difficulties": ["低", "中", "中高", "高"],
+    "question_types": ["选择题", "填空题", "阅读题", "表达题"],
+    "default_weak_topics": ["阅读理解", "写作表达", "字词积累"],
+    "assessment_policy": {
+      "weakness": 0.4,
+      "difficulty": 0.25,
+      "chapter_balance": 0.35
+    }
+  }
+}

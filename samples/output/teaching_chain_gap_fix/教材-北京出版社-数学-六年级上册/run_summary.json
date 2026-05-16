@@ -1,0 +1,46 @@
+{
+  "document_id": "教材-北京出版社-数学-六年级上册",
+  "title": "教材-北京出版社-数学-六年级上册",
+  "subject": "数学",
+  "grade": "六年级上册",
+  "knowledge_points": 120,
+  "lesson_units": 11,
+  "questions": 20,
+  "quality_issues": [
+    {
+      "code": "LOW_TOTAL_COVERAGE",
+      "severity": "warning",
+      "message": "题目覆盖的知识点比例偏低",
+      "target": "question_bank"
+    }
+  ],
+  "files": {
+    "docjson": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/docjson.json",
+    "knowledge_matrix": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/knowledge_matrix.json",
+    "course_outline": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/course_outline.json",
+    "lesson_plan_md": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/lesson_plan.md",
+    "lesson_plan_docx": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/lesson_plan.docx",
+    "lesson_plan_pdf": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/lesson_plan.pdf",
+    "ppt_script_md": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/ppt_script.md",
+    "pptx": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/courseware.pptx",
+    "question_bank_json": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/question_bank.json",
+    "question_bank_md": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/question_bank.md",
+    "answer_key_md": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/answer_key.md",
+    "answer_key_docx": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/answer_key.docx",
+    "answer_key_pdf": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/answer_key.pdf",
+    "homework_docx": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/homework.docx",
+    "homework_pdf": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/homework.pdf",
+    "exam_docx": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/exam.docx",
+    "exam_pdf": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/exam.pdf",
+    "coverage_csv": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/coverage_report.csv",
+    "coverage_xlsx": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/coverage_report.xlsx",
+    "summary_html": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/resource_package.html",
+    "quality_report": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/quality_report.json",
+    "review_checklist": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/review_checklist.json",
+    "vector_index": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/knowledge_vector_index.json",
+    "template_config": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/template_config.json",
+    "feature_matrix": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/feature_matrix.json",
+    "run_summary": "samples/output/teaching_chain_gap_fix/教材-北京出版社-数学-六年级上册/run_summary.json",
+    "elapsed_seconds": "0.05"
+  }
+}

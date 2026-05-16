@@ -1,0 +1,10 @@
+services:
+  teaching-chain:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./samples:/app/samples
+      - ./教育赛题:/app/教育赛题
+    environment:
+      PYTHONUNBUFFERED: "1"

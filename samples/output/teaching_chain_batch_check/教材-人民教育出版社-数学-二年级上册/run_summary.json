@@ -1,0 +1,35 @@
+{
+  "document_id": "教材-人民教育出版社-数学-二年级上册",
+  "title": "教材-人民教育出版社-数学-二年级上册",
+  "subject": "数学",
+  "grade": "二年级上册",
+  "knowledge_points": 40,
+  "lesson_units": 7,
+  "questions": 30,
+  "quality_issues": [
+    {
+      "code": "LOW_IMPORTANT_COVERAGE",
+      "severity": "error",
+      "message": "重点知识点覆盖率不足 80%",
+      "target": "question_bank"
+    }
+  ],
+  "files": {
+    "docjson": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/docjson.json",
+    "knowledge_matrix": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/knowledge_matrix.json",
+    "course_outline": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/course_outline.json",
+    "lesson_plan_md": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/lesson_plan.md",
+    "lesson_plan_docx": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/lesson_plan.docx",
+    "ppt_script_md": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/ppt_script.md",
+    "pptx": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/courseware.pptx",
+    "question_bank_json": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/question_bank.json",
+    "question_bank_md": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/question_bank.md",
+    "homework_docx": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/homework.docx",
+    "exam_docx": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/exam.docx",
+    "coverage_csv": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/coverage_report.csv",
+    "coverage_xlsx": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/coverage_report.xlsx",
+    "quality_report": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/quality_report.json",
+    "run_summary": "samples/output/teaching_chain_batch_check/教材-人民教育出版社-数学-二年级上册/run_summary.json",
+    "elapsed_seconds": "0.04"
+  }
+}

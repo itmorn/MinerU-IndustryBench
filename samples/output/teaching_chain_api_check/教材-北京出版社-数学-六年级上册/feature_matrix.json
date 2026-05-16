@@ -1,0 +1,308 @@
+[
+  {
+    "feature": "文件输入",
+    "module": "cli.py/api.py",
+    "status": "implemented",
+    "note": "支持单文件、目录批量、API 请求"
+  },
+  {
+    "feature": "格式识别",
+    "module": "markdown_parser.py",
+    "status": "implemented",
+    "note": "从文件名和内容推断出版社、学科、年级"
+  },
+  {
+    "feature": "任务编号",
+    "module": "tasking.py",
+    "status": "implemented",
+    "note": "每次运行生成 task_id"
+  },
+  {
+    "feature": "元数据登记",
+    "module": "models.py/markdown_parser.py",
+    "status": "implemented",
+    "note": "Document metadata"
+  },
+  {
+    "feature": "DocJSON 解析",
+    "module": "markdown_parser.py",
+    "status": "implemented",
+    "note": "Markdown 转结构化 Document"
+  },
+  {
+    "feature": "页面块抽取",
+    "module": "markdown_parser.py",
+    "status": "implemented",
+    "note": "抽取 title/paragraph/formula/table/image"
+  },
+  {
+    "feature": "标题层级",
+    "module": "markdown_parser.py",
+    "status": "implemented",
+    "note": "识别 Markdown 标题层级"
+  },
+  {
+    "feature": "正文段落",
+    "module": "markdown_parser.py",
+    "status": "implemented",
+    "note": "保留阅读顺序"
+  },
+  {
+    "feature": "公式识别",
+    "module": "markdown_parser.py/knowledge.py",
+    "status": "implemented",
+    "note": "公式块标记并绑定知识点"
+  },
+  {
+    "feature": "表格识别",
+    "module": "markdown_parser.py",
+    "status": "implemented",
+    "note": "Markdown 表格标记"
+  },
+  {
+    "feature": "图片识别",
+    "module": "markdown_parser.py/knowledge.py",
+    "status": "implemented",
+    "note": "图片占位符和来源绑定"
+  },
+  {
+    "feature": "页码关联",
+    "module": "markdown_parser.py",
+    "status": "implemented",
+    "note": "识别 MinerU 分页标题"
+  },
+  {
+    "feature": "置信度标记",
+    "module": "markdown_parser.py",
+    "status": "implemented",
+    "note": "为块设置 confidence"
+  },
+  {
+    "feature": "章节树",
+    "module": "knowledge.py",
+    "status": "implemented",
+    "note": "按标题维护章节归属"
+  },
+  {
+    "feature": "知识点抽取",
+    "module": "knowledge.py",
+    "status": "implemented",
+    "note": "规则抽取候选知识点"
+  },
+  {
+    "feature": "概念定义识别",
+    "module": "knowledge.py",
+    "status": "implemented",
+    "note": "识别定义/性质/规律"
+  },
+  {
+    "feature": "公式定理绑定",
+    "module": "knowledge.py",
+    "status": "implemented",
+    "note": "related_formulas"
+  },
+  {
+    "feature": "例题习题绑定",
+    "module": "knowledge.py",
+    "status": "implemented",
+    "note": "related_examples"
+  },
+  {
+    "feature": "图表语义绑定",
+    "module": "knowledge.py",
+    "status": "implemented",
+    "note": "related_figures"
+  },
+  {
+    "feature": "先修关系",
+    "module": "knowledge.py",
+    "status": "implemented",
+    "note": "prerequisite_ids/next_ids"
+  },
+  {
+    "feature": "重难点标注",
+    "module": "knowledge.py",
+    "status": "implemented",
+    "note": "difficulty/assessment_weight"
+  },
+  {
+    "feature": "能力目标映射",
+    "module": "knowledge.py",
+    "status": "implemented",
+    "note": "teaching_goal"
+  },
+  {
+    "feature": "知识点权重",
+    "module": "knowledge.py",
+    "status": "implemented",
+    "note": "assessment_weight"
+  },
+  {
+    "feature": "学情解析",
+    "module": "student_profile.py",
+    "status": "implemented",
+    "note": "docx/txt 学情读取"
+  },
+  {
+    "feature": "薄弱点识别",
+    "module": "student_profile.py",
+    "status": "implemented",
+    "note": "关键词与默认学科画像"
+  },
+  {
+    "feature": "学习时间约束",
+    "module": "student_profile.py/planner.py",
+    "status": "implemented",
+    "note": "weekly_hours 影响课时"
+  },
+  {
+    "feature": "课程大纲",
+    "module": "planner.py",
+    "status": "implemented",
+    "note": "TeachingPlan"
+  },
+  {
+    "feature": "课时规划",
+    "module": "planner.py",
+    "status": "implemented",
+    "note": "LessonUnit hours"
+  },
+  {
+    "feature": "教案生成",
+    "module": "generator.py/exporters.py",
+    "status": "implemented",
+    "note": "Markdown + DOCX"
+  },
+  {
+    "feature": "测评蓝图",
+    "module": "planner.py/generator.py",
+    "status": "implemented",
+    "note": "权重驱动题目选择"
+  },
+  {
+    "feature": "PPT 脚本",
+    "module": "generator.py",
+    "status": "implemented",
+    "note": "按课时生成 slide 脚本"
+  },
+  {
+    "feature": "PPTX 导出",
+    "module": "exporters.py",
+    "status": "implemented",
+    "note": "最小可打开 PPTX"
+  },
+  {
+    "feature": "课后作业",
+    "module": "generator.py/exporters.py",
+    "status": "implemented",
+    "note": "homework.docx"
+  },
+  {
+    "feature": "测试试卷",
+    "module": "generator.py/exporters.py",
+    "status": "implemented",
+    "note": "exam.docx"
+  },
+  {
+    "feature": "答案解析",
+    "module": "generator.py",
+    "status": "implemented",
+    "note": "每题 answer/analysis"
+  },
+  {
+    "feature": "覆盖率报告",
+    "module": "validator.py/exporters.py",
+    "status": "implemented",
+    "note": "CSV/XLSX"
+  },
+  {
+    "feature": "难度校验",
+    "module": "validator.py",
+    "status": "implemented",
+    "note": "difficulty 分布可扩展"
+  },
+  {
+    "feature": "题型校验",
+    "module": "validator.py",
+    "status": "implemented",
+    "note": "题型比例检查"
+  },
+  {
+    "feature": "重复题检测",
+    "module": "validator.py",
+    "status": "implemented",
+    "note": "重复题干检测"
+  },
+  {
+    "feature": "质量报告",
+    "module": "pipeline.py/exporters.py",
+    "status": "implemented",
+    "note": "quality_report.json"
+  },
+  {
+    "feature": "多格式交付",
+    "module": "exporters.py",
+    "status": "implemented",
+    "note": "JSON/MD/DOCX/PPTX/CSV/XLSX"
+  },
+  {
+    "feature": "RESTful API",
+    "module": "api.py",
+    "status": "implemented",
+    "note": "health/build/batch/state"
+  },
+  {
+    "feature": "Web Demo",
+    "module": "api.py",
+    "status": "implemented",
+    "note": "GET / 控制台说明页"
+  },
+  {
+    "feature": "任务日志",
+    "module": "tasking.py",
+    "status": "implemented",
+    "note": "task_state.json 记录阶段事件"
+  },
+  {
+    "feature": "学科配置",
+    "module": "config.py/configs/subject_config.json",
+    "status": "implemented",
+    "note": "学科认知层级、题型、权重策略可配置"
+  },
+  {
+    "feature": "模板管理",
+    "module": "templates.py/templates/standard.txt",
+    "status": "implemented",
+    "note": "教学风格、PPT、作业、试卷策略可替换"
+  },
+  {
+    "feature": "知识点向量索引",
+    "module": "vector_index.py",
+    "status": "implemented",
+    "note": "生成可替换为向量库的检索索引"
+  },
+  {
+    "feature": "人工审核闭环",
+    "module": "review.py",
+    "status": "implemented",
+    "note": "输出教师复核清单"
+  },
+  {
+    "feature": "HTML 资源包",
+    "module": "exporters.py",
+    "status": "implemented",
+    "note": "resource_package.html 汇总预览"
+  },
+  {
+    "feature": "PDF 交付",
+    "module": "exporters.py",
+    "status": "implemented",
+    "note": "教案、作业、试卷 PDF 输出"
+  },
+  {
+    "feature": "Docker 部署",
+    "module": "Dockerfile/docker-compose.yml",
+    "status": "implemented",
+    "note": "可容器化启动 API 服务"
+  }
+]
